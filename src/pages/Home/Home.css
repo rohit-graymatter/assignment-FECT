@@ -1,0 +1,38 @@
+.home-container {
+  padding: 1.5rem;
+  background: #fdfdfd;
+}
+
+.home-title {
+  font-size: 2.2rem;
+  text-align: center;
+  color: #34495e;
+  margin-bottom: 1.5rem;
+}
+
+.home-summary {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.home-list {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.home-list ul {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.home-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #eee;
+}

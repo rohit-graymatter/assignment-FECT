@@ -1,0 +1,84 @@
+.cab-container {
+  padding: 1.5rem;
+  background: #f0f8ff;
+}
+
+.cab-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+  color: #2c3e50;
+}
+
+.cab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 1rem;
+}
+
+.cab-card {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.cab-card:hover {
+  transform: translateY(-3px);
+}
+
+.cab-img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+.add-btn,
+.remove-btn,
+.delete-btn {
+  margin-top: 0.5rem;
+  padding: 0.4rem 0.8rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.add-btn {
+  background: #27ae60;
+  color: #fff;
+}
+.remove-btn {
+  background: #c0392b;
+  color: #fff;
+}
+.delete-btn {
+  background: #e67e22;
+  color: #fff;
+  margin-left: 0.5rem;
+}
+
+.cab-admin-form {
+  margin-top: 2rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.cab-admin-form input {
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.cab-admin-form button {
+  background: #2980b9;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
